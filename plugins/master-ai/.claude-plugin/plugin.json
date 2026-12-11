@@ -1,0 +1,8 @@
+{
+  "name": "master-ai",
+  "version": "1.0.0",
+  "description": "CAMPのUSCPA学習コーチ（8モード）",
+  "author": {
+    "name": "CAMP"
+  }
+}

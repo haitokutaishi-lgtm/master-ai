@@ -1,0 +1,13 @@
+{
+  "name": "camp",
+  "owner": {
+    "name": "CAMP"
+  },
+  "plugins": [
+    {
+      "name": "master-ai",
+      "source": "./plugins/master-ai",
+      "description": "CAMPのUSCPA学習コーチ（8モード）"
+    }
+  ]
+}
